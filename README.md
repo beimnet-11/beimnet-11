@@ -4,9 +4,9 @@
 I'm Beimnet Abera, a Software Engineer from ASTU. I build backend APIs, full-stack web & mobile apps, and AI automations with Python, FastAPI, Django, Node.js, React, and Next.js.
 
 ## Current Status
-- Building backend APIs, full-stack apps, and AI integrations
-- Freelancing on Upwork and shipping client projects
-- Improving system design and problem-solving
+* Building backend APIs, full-stack apps, and AI integrations
+* Freelancing on Upwork and shipping client projects
+* Improving system design and problem-solving
 
 ## Tech Stack
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -21,7 +21,7 @@ I'm Beimnet Abera, a Software Engineer from ASTU. I build backend APIs, full-sta
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 ## 📊 GitHub Stats
-![Beimnet's GitHub stats](https://github-readme-stats.vercel.app/api?username=beimnet-11&show_icons=true&theme=tokyonight&include_all_commits=true)
+![Beimnet's GitHub stats](https://github-readme-stats.vercel.app/api?username=beimnet-11&show_icons=true&theme=tokyonight)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=beimnet-11&layout=compact&theme=tokyonight)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=beimnet-11&theme=tokyonight)
 
