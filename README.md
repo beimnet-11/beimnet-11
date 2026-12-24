@@ -29,6 +29,8 @@ I'm Beimnet Abera, a Software Engineer from ASTU. I build backend APIs, full-sta
 
 ## Connect with Me
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beimnet.abera88@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/beimnet-abera-24191637a)
+[![Upwork](https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/~0114252b6470cf01d4?mp_source=share)
 
 ### Scan to Save Contact
 <p align="center">
