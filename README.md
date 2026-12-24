@@ -26,4 +26,4 @@ I'm Beimnet Abera, a Software Engineer from ASTU. I build backend APIs, full-sta
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=beimnet-11&theme=tokyonight)
 
 ## Connect with Me
-[![Email](
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beimnet.abera88@gmail.com)
