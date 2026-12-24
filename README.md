@@ -25,6 +25,9 @@ I'm Beimnet Abera, a Software Engineer from ASTU. I build backend APIs, full-sta
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=beimnet-11&layout=compact&theme=tokyonight)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=beimnet-11&theme=tokyonight)
 
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/04a8e3a1-16f7-4665-8931-68364b1d266f" />
+
+
 ## Connect with Me
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beimnet.abera88@gmail.com)
 
