@@ -21,9 +21,12 @@ I'm Beimnet Abera, a Software Engineer from ASTU. I build backend APIs, full-sta
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 ## 📊 GitHub Stats
-![Beimnet's GitHub stats](https://github-readme-stats.vercel.app/api?username=beimnet-11&show_icons=true&theme=tokyonight&include_all_commits=true&hide=contribs)
+![Beimnet's GitHub stats](https://github-readme-stats.vercel.app/api?username=beimnet-11&show_icons=true&theme=tokyonight&hide=contribs)
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=beimnet-11&layout=compact&theme=tokyonight)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=beimnet-11&theme=tokyonight)
 
 ## Connect with Me
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:beimnet.abera88@gmail.com)
+
+---
+*Always curious, always building, always learning!*
